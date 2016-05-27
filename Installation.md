@@ -3,10 +3,10 @@
 Disclaimer: *I'm not very familiar with the Python language or how it operates. This installation wiki is based on my personal interpretation and may not accurately describe what things are or how they work. However, it was enough for me to install and run the library from scratch. Also, I did it on Windows 7 and have no real idea how to do it on other operating systems.*
 
 ### Requirements  
-You will need [**Python**](https://www.python.org/downloads/) (2.7), [**Jinja2**](http://jinja.pocoo.org/docs/dev/intro/#installation) (a python package) and the [**SASS**](http://sass-lang.com/install) compiler.
+You will need [**Python**](https://www.python.org/downloads/) (2.x), [**Jinja2**](http://jinja.pocoo.org/docs/dev/intro/#installation) (a python package) and the [**SASS**](http://sass-lang.com/install) compiler.
 
 ### Installation (Python)
-Download and install [**Python**](https://www.python.org/downloads/) (~2.7). If you are running it on Windows, then add it to the [**PATH**](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them#answer-284351). This will come in handy when running python scripts in the future.
+Download and install [**Python**](https://www.python.org/downloads/) (2.x). If you are running it on Windows, then add it to the [**PATH**](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them#answer-284351). This will come in handy when running python scripts in the future.
 
 Download and install [**pip**](https://pip.pypa.io/en/stable/installing/#installing-with-get-pip-py). This makes downloading other packages easier. *(optional, but strongly recommended)*
 
