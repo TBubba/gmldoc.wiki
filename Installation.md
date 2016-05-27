@@ -14,7 +14,7 @@ Download and install [**Jinja2**](http://jinja.pocoo.org/docs/dev/intro/). If yo
 
 Add relevant paths to [**PYTHONPATH**](http://stackoverflow.com/questions/3701646/how-to-add-to-the-pythonpath-in-windows-7#answer-17176423). If you are on Windows, then you can edit it the same way you edit **PATH**.
 
-Add the following (or corresponding, depending on your settings) paths to the **PYTHONPATH**, if you haven't already.
+Add the following (or corresponding, depending on your settings and version) paths to the **PYTHONPATH**, if you haven't already.
 
 ``C:\Python27;C:\Python27\Lib;C:\Python27\Lib\site-packages;`` 
 
