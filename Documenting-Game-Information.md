@@ -1,0 +1,15 @@
+# Game Information
+[**Game Information**](http://docs.yoyogames.com/index.html?page=source/dadiospice/000_using gamemaker/game information.html) is a Rich Text File (RTF) located in every Game Maker project. And since Game Maker: Studio, this file is not packaged with the game on compilation, making it a "scratch pad" for the developer.  
+
+Because the file is only available to the developer, and it follows the project when exported, it is an ideal place to store documentation data.
+
+# Format
+The scripts documentation format follows the [general documentation format](documenting#format).
+
+# Tokens
+*To be announced.*
+
+### Flags
+
+# Object Structure
+The *Game Information* is represented by a `string` called `help` inside the `Project` class. The string will contain the plain text version of all comments inside the help file.
