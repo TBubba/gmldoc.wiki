@@ -1,22 +1,15 @@
 # Documenting
 
 ## Format
-**Creating documentation**  
-Typing ``///`` (three forward slashes) starts a *special comment*, *documentation comment* or just *documentation*. Everything that comes after them on the same row will become documentation, just like anything after ``//`` (two forward slashes) becomes a comment.  
+*Also known as the "General Documentation Format". It is general in the sense that all documentation this program extracts should follow it. It is not directly based on any sort of widespread standard.*
+
+**Starting documentation**  
+Typing ``///`` (three forward slashes) starts a *special comment* or *documentation comment* or just *documentation*. Everything that comes after them on the same line will become documentation, just like anything after ``//`` (two forward slashes) becomes a comment.  
 ```
-///This will show up in the documentation, under the current scripts description. (this is documentation)
+///This is documentation, the documentation compiler will snap this up.
 //And this won't. (this is a comment)
 ```
---
 
-**Syntax line**  
-If the first line of a script starts with ```///```, it is assumed to be the scripts *syntax*. Here you should type the function name followed by ``(`` and the names of all arguments separated by ``,`` and with a ``)`` at the end. Game Maker already checks for this and displays it in the "Completion Options", we are only taking advantage of that.  
-In the scenario below, the first line (``some_script`` and not ``another_script``) will become the syntax given that there are no lines above it.
-
-```
-///some_script(and,some,parameters)
-///another_script(with,other,parameters,and,all,that)
-```
 --
 
 **Blank spaces**  
@@ -39,16 +32,14 @@ You can write HTML tags in the documentation. They work just like you would expe
 
 --
 
-**Tokens and targets**  
-``/// @some_token everything that comes after the token goes to it's target``  
-Starting a documentation comment with ``@`` indicates that this line will be dedicated to a *token*. Tokens are used to select the target of the following text on same line. Targets are the different places in the documentation the text can be placed, like a script parameter or the return value. Or somewhere hidden like the flags.
+**Restrictions**  
+There are restrictions on which characters can be used. In the future, UTF-8 (or alike) will be used, but at the moment ASCII is used. This works fine for the most part as long as you are documenting in English.
 
-There are several types of targets:
-* **Syntax** One target per script, accessed with the syntax line.
-* **Description** One target per script, accessed with any non-token documentation line (except the syntax line).
-* **Parameters** 0-15 targets per script, accessed with the ``@param argument`` token, where ``argument`` determines the target.
-* **Return** One target per script, accessed with the ``@return`` token.
-* **Flags** Accessed with the ``@flags`` token, read more about it in the following section.
+--
+
+**Tokens**  
+``/// @some_token everything that comes after the token will be used for the tokens purpose``  
+Starting a documentation comment with ``@`` indicates that this line will be dedicated to a *token*. Tokens are like functions and will use everything that comes after them (on the same line) as either one or multiple parameters. And just like functions, tokens have "scopes" which means that all tokens can not be user everywhere. Some might work in [scripts](../documenting-script#tokens) (like `@param`) while other might in the [game information](../documenting-game-information#tokens) (like `@ignore`).
 
 --
 
