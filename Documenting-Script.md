@@ -33,12 +33,32 @@ Example: `@return string The name of the watermelon`
 | `private` | `0` | `1` | If the script should not be included in the documentation. |
 
 # Object Structure
-Scripts are represented by the `Method` class. Which inherits from the `ProjectItem` type. The `Method` class has the following properties:  
+Scripts are represented by the `Method` class. The parameters of the script are represented by the class `MethodParam`, and the return value `MethodReturn`.  
 
-| Property Name | Type |
-|:------------- |:----------------- |
-| `name`        | `(string)`        |
-| `params`      | `(MethodParam[])` |
-| `syntax`      | `(string)`        |
-| `description` | `(string)`        |
-| `ret`         | `(MethodReturn)`  |
+### `Method`
+Has class has the following properties (it also has properties inherited from `ProjectItem`):  
+
+| Property Name | Type              | Description                                       |
+|:------------- |:----------------- |:------------------------------------------------- |
+| `name`        | `string`        | The name of the script                            |
+| `params`      | [`MethodParam[]`](#methodparam) | A collection of the parameters                    |
+| `syntax`      | `string`        | The syntax of the script (ex. `some_script(x,y)`) |
+| `description` | `string`        | The description of the script                     |
+| `ret`         | [`MethodReturn`](#methodreturn) | The return type and value of the script           |
+
+### `MethodParam`
+Has class has the following properties:  
+
+| Property Name | Type              | Description                                               |
+|:------------- |:----------------- |:--------------------------------------------------------- |
+| `name`        | `string`        | The name of the parameter (should be same as in syntax)   |
+| `type`        | `string`        | The type of the parameter (currently only 1 is supported) |
+| `description` | `string`        | The description of the parameter (what it represents)     |
+
+### `MethodReturn`
+Has class has the following properties:  
+
+| Property Name | Type              | Description |
+|:------------- |:----------------- |:-------------------------------------------------------------- |
+| `type`        | `string`        | The type of the returned value (currently only 1 is supported) |
+| `description` | `string`        | The description of the returned value (what it represents)     |
