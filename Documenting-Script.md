@@ -41,7 +41,7 @@ Has class has the following properties (it also has properties inherited from `P
 | Property Name | Type              | Description                                       |
 |:------------- |:----------------- |:------------------------------------------------- |
 | `name`        | `string`          | The name of the script                            |
-| `params`      | `[MethodParam](#methodparam)[]` | A collection of the parameters      |
+| `params`      | [`MethodParam[]`](#methodparam) | A collection of the parameters      |
 | `syntax`      | `string`          | The syntax of the script (ex. `some_script(x,y)`) |
 | `description` | `string`          | The description of the script                     |
 | `ret`         | [`MethodReturn`](#methodreturn) | The return type and value of the script |
