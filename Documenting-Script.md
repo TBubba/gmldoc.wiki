@@ -33,7 +33,7 @@ Example: `@return string The name of the watermelon`
 | `private` | `0` | `1` | If the script should not be included in the documentation. |
 
 # Object Structure
-Scripts are represented by the `Method` class. They inherit from the `ProjectItem` type. They have the following properties:  
+Scripts are represented by the `Method` class. Which inherits from the `ProjectItem` type. The `Method` class has the following properties:  
 
 | Property Name | Type |
 |:------------- |:----------------- |
