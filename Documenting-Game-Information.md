@@ -12,4 +12,13 @@ The scripts documentation format follows the [general documentation format](docu
 ### Flags
 
 # Object Structure
-The *Game Information* is represented by a `string` called `help` inside the `Project` class. The string will contain the plain text version of all comments inside the help file.
+The *Game Information* is represented by the `ProjectHelp` class.
+
+### `ProjectHelp`
+Has class has the following properties:  
+
+| Property Name    | Type         | Description |
+|:---------------- |:-------------|:----------- |
+| `plaintext`      | `string`     | All the text from the help file converted in to plain text. Not only comments |
+| `comments`       | `string`     | The comments from the help file |
+| `comments_split` | `string[]`   | Same as `comments`, but split on each new line |
