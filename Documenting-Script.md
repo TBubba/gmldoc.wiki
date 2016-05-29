@@ -15,11 +15,11 @@ In the scenario below, the first line (``some_script`` and not ``another_script`
 --
 
 # Tokens
-| Token Name | Format | Description |
-|:---------- |:-------|:----------- |
-| `@param`   | `<name> <type> description` | Set the type and description of the named parameter |
-| `@return`  | `<type> description` | Sets the type and description of the return value |
-| `@flags`   | `(<flag>(=<value>) )...` | Sets one or multiple flags to a specific, or set-def, value |
+| Token Name | Format                      | Description                                                 |
+|:---------- |:----------------------------|:----------------------------------------------------------- |
+| `@param`   | `<name> <type> description` | Set the type and description of the named parameter         |
+| `@return`  | `<type> description`        | Sets the type and description of the return value           |
+| `@flags`   | `(<flag>(=<value>) )...`    | Sets one or multiple flags to a specific, or set-def, value |
 
 **@params**  
 Example: `@param amount real The amount of seeds in the watermelon`    
@@ -40,25 +40,25 @@ Has class has the following properties (it also has properties inherited from `P
 
 | Property Name | Type              | Description                                       |
 |:------------- |:----------------- |:------------------------------------------------- |
-| `name`        | `string`        | The name of the script                            |
-| `params`      | [`MethodParam[]`](#methodparam) | A collection of the parameters                    |
-| `syntax`      | `string`        | The syntax of the script (ex. `some_script(x,y)`) |
-| `description` | `string`        | The description of the script                     |
-| `ret`         | [`MethodReturn`](#methodreturn) | The return type and value of the script           |
+| `name`        | `string`          | The name of the script                            |
+| `params`      | [`MethodParam[]`](#methodparam) | A collection of the parameters      |
+| `syntax`      | `string`          | The syntax of the script (ex. `some_script(x,y)`) |
+| `description` | `string`          | The description of the script                     |
+| `ret`         | [`MethodReturn`](#methodreturn) | The return type and value of the script |
 
 ### `MethodParam`
 Has class has the following properties:  
 
 | Property Name | Type              | Description                                               |
 |:------------- |:----------------- |:--------------------------------------------------------- |
-| `name`        | `string`        | The name of the parameter (should be same as in syntax)   |
-| `type`        | `string`        | The type of the parameter (currently only 1 is supported) |
-| `description` | `string`        | The description of the parameter (what it represents)     |
+| `name`        | `string`          | The name of the parameter (should be same as in syntax)   |
+| `type`        | `string`          | The type of the parameter (currently only 1 is supported) |
+| `description` | `string`          | The description of the parameter (what it represents)     |
 
 ### `MethodReturn`
 Has class has the following properties:  
 
 | Property Name | Type              | Description |
 |:------------- |:----------------- |:-------------------------------------------------------------- |
-| `type`        | `string`        | The type of the returned value (currently only 1 is supported) |
-| `description` | `string`        | The description of the returned value (what it represents)     |
+| `type`        | `string`          | The type of the returned value (currently only 1 is supported) |
+| `description` | `string`          | The description of the returned value (what it represents)     |
