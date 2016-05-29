@@ -19,6 +19,6 @@ Has class has the following properties:
 
 | Property Name    | Type         | Description |
 |:---------------- |:-------------|:----------- |
-| `plaintext`      | `string`     | All the text from the help file converted in to plain text. Not only comments |
+| `plaintext`      | `string`     | **All** text from the help file converted in to plain text. |
 | `docs`           | `string`     | The documentation from the help file |
 | `docs_split`     | `string[]`   | Same as `docs`, but split on each new line |
