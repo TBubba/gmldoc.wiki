@@ -46,7 +46,7 @@ Has class has the following properties (it also has properties inherited from `P
 | `syntax`      | `string`          | The syntax of the script (ex. `some_script(x,y)`) |
 | `description` | `string`          | The description of the script                     |
 | `ret`         | [`MethodReturn`](#methodreturn) | The return type and value of the script |
-| `flags`       | `dict[string:?]`  | All flags from the documentation comments         |
+| `flags`       | `dict[string:string]`  | All flags from the documentation comments         |
 
 ### `MethodParam`
 Has class has the following properties:  
