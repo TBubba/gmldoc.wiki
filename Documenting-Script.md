@@ -31,6 +31,7 @@ Example: `@return string The name of the watermelon`
 | Flag Name | def | set-def | Description |
 |:--------- |:---:|:-------:| :---------- |
 | `private` | `0` | `1` | If the script should not be included in the documentation. |
+| `nosidebar` | `0` | `1` | If the script should not shown in the sidebar. |
 
 # Object Structure
 Scripts are represented by the `Method` class. The parameters of the script are represented by the class `MethodParam`, and the return value `MethodReturn`.  
