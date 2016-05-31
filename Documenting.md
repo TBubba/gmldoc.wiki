@@ -39,7 +39,7 @@ There are restrictions on which characters can be used. In the future, UTF-8 (or
 
 **Tokens**  
 ``/// @some_token everything that comes after the token will be used for the tokens purpose``  
-Starting a documentation comment with ``@`` indicates that this line will be dedicated to a *token*. Tokens are like functions and will use everything that comes after them (on the same line) as either one or multiple parameters. And just like functions, tokens have "scopes" which means that all tokens can not be user everywhere. Some might work in [scripts](../documenting-script#tokens) (like `@param`) while other might in the [game information](../documenting-game-information#tokens) (like `@ignore`).
+Starting a documentation comment with ``@`` indicates that this line will be dedicated to a *token*. Tokens are like functions and will use everything that comes after them (on the same line) as either one or multiple parameters. And just like functions, tokens have "scopes" which means that all tokens can not be user everywhere. Some might work in [scripts](../documenting-script#tokens) (like `@param`) while other might in the [game information](../documenting-game-information#tokens) (like `@there_is_no_unique_token_here_yet`).
 
 --
 
