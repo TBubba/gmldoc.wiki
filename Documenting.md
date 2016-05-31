@@ -33,7 +33,10 @@ You can write HTML tags in the documentation. They work just like you would expe
 --
 
 **Restrictions**  
-There are restrictions on which characters can be used. In the future, UTF-8 (or alike) will be used, but at the moment ASCII is used. This works fine for the most part as long as you are documenting in English.
+There are restrictions on which characters can be used. In the future, UTF-8 (or alike) will be used, but at the moment (7-bit) ASCII is used. This works fine for the most part as long as you are documenting in English.
+```
+/// Sorry. But 'Å', 'Ä', 'Ö' and the rest of the non-ASCII (7-bit) characters are not supported.
+```
 
 --
 
@@ -44,7 +47,7 @@ Starting a documentation comment with ``@`` indicates that this line will be ded
 --
 
 **Flags**  
-Every script has a collection of flags. Every flag is like a variable and keeps a value. You set the value of a flag by typing its name followed by ``=`` (equals) and then the value. Flags that haven't been changed will keep their default (``def``) value, and flags that are set without ``=`` (and the subsequent value) will be set to their default set (``def-set``) value.  
+Every script has a collection of flags. Every flag is like a variable and keeps a value. You set the value of a flag by typing its name followed by ``=`` (equals) and then the value. Flags that haven't been changed will keep their default (``def``) value, and flags that are set without ``=`` (and the subsequent value) will be set to their default set (``def-set``) value. Just like the tokens, some flags are specific to [scripts](documenting-script#flags) and some to the [game information](documenting-game-information#flags).  
 
 --
 
