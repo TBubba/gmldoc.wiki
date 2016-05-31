@@ -22,10 +22,10 @@ The scripts documentation format follows the [general documentation format](docu
 TODO (not implemented yet, considering to not add it)  
 
 **`nojs`**  
-To enable JavaScript, you have to explicitly set the value to `0`. And it can only be set once per project, all but the first attempts to set it will be ignored. This is for security reasons, since malicious JavaScript *could* be dangerous to your system. Settings this to `0` at the first row is a good idea if you are compiling someone else's project.
+To enable JavaScript, you have to explicitly set the value to `'0'`. And it can only be set once per project, all but the first attempts to set it will be ignored. This is for security reasons, since malicious JavaScript *could* be dangerous to your system. Settings this to `'0'` at the first row is a good idea if you are compiling someone else's project.
 
 **`structsidebar`**  
-Short for "structured sidebar". If ´'1'´, the sidebar will be structured like in the project file. Otherwise scripts will be listed in a single list in the sidebar.  
+Short for "structured sidebar". If `'1'`, the sidebar will be structured like in the project file. Otherwise scripts will be listed in a single list in the sidebar.  
 
 # Object Structure
 The *Game Information* is represented by the `ProjectHelp` class.
