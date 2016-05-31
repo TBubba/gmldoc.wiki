@@ -46,10 +46,6 @@ Starting a documentation comment with ``@`` indicates that this line will be ded
 **Flags**  
 Every script has a collection of flags. Every flag is like a variable and keeps a value. You set the value of a flag by typing its name followed by ``=`` (equals) and then the value. Flags that haven't been changed will keep their default (``def``) value, and flags that are set without ``=`` (and the subsequent value) will be set to their default set (``def-set``) value.  
 
-Flags:  
-* **private** ``def: False`` ``def-set: True`` If true, the script will not be included in the documentation.
-* more to come...
-
 --
 
 ### Examples:
