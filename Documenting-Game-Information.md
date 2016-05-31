@@ -7,9 +7,25 @@ Because the file is only available to the developer, and it follows the project 
 The scripts documentation format follows the [general documentation format](documenting#format).
 
 # Tokens
-*To be announced.*
+| Token Name | Format                      | Description                                                 |
+|:---------- |:----------------------------|:----------------------------------------------------------- |
+| `@flags`   | `(<flag>(=<value>) )...`    | Sets one or multiple flags to a specific, or set-def, value |
 
-### Flags
+# Flags
+| Flag Name | def | set-def | Description |
+|:--------- |:---:|:-------:| :---------- |
+| `ignore` | `0` | `1` | If the documentation in "Game Information" should be ignored. |
+| `nojs` | `1` | `1` | If JavaScript should not be copied to the final docs. |
+| `structsidebar` | `1` | `0` | If the script should not shown in the sidebar. |
+
+**`ignore`**  
+TODO (not implemented yet, considering to not add it)  
+
+**`nojs`**  
+To enable JavaScript, you have to explicitly set the value to `0`. And it can only be set once per project, all but the first attempts to set it will be ignored. This is for security reasons, since malicious JavaScript *could* be dangerous to your system. Settings this to `0` at the first row is a good idea if you are compiling someone else's project.
+
+**`structsidebar`**  
+Short for "structured sidebar". If ´'1'´, the sidebar will be structured like in the project file. Otherwise scripts will be listed in a single list in the sidebar.  
 
 # Object Structure
 The *Game Information* is represented by the `ProjectHelp` class.
